@@ -29,7 +29,7 @@ A modern, responsive product browsing application built with **Next.js 14 (App R
 
 1. **Clone the repository**
 ```bash
-git clone <repository-url>
+git clone https://github.com/yugank435/product-explorer.git
 cd product-explorer-dashboard
 ```
 

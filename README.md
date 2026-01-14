@@ -1,36 +1,97 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Product Explorer Dashboard
 
-## Getting Started
+A modern, responsive product browsing application built with **Next.js 14 (App Router)**, **TypeScript**, and **Tailwind CSS**. Features product listing, filtering, favorites management, and dark mode.
 
-First, run the development server:
+## ✨ Features
 
+### ✅ Core Features (Required)
+- **Product Listing Page** - Fetches from [Fake Store API](https://fakestoreapi.com/products)
+- **Search & Filtering** - Real-time search by title/description + category filtering
+- **Product Details Page** - Dynamic routing (`/products/[id]`) with full product information
+- **Favorites System** - Mark/unmark products as favorites with localStorage persistence
+- **Responsive Design** - Mobile-first, fully responsive on all devices (mobile, tablet, desktop)
+- **Loading & Error States** - Skeleton loaders and meaningful error messages
+
+## 🛠 Tech Stack
+
+- **Next.js 14** (App Router)
+- **TypeScript** (Strict mode, no `any` types)
+- **Tailwind CSS** (Utility-first styling with dark mode)
+- **Fake Store API** (Product data source)
+- **React Context API** (State management for favorites)
+- **Lucide React** (Icons)
+
+
+### Prerequisites
+- Node.js 18+ and npm/yarn/pnpm
+
+### Installation
+
+1. **Clone the repository**
+```bash
+git clone <repository-url>
+cd product-explorer-dashboard
+```
+
+2. **Install dependencies**
+```bash
+npm install
+# or
+yarn install
+# or
+pnpm install
+```
+
+3. **Run the development server**
 ```bash
 npm run dev
 # or
 yarn dev
 # or
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4. **Open your browser**
+Navigate to [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📱 Features in Detail
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 🔍 Search & Filtering
+- **Real-time search** - Instantly filters products by title or description
+- **Category filtering** - Filter by electronics, jewelry, clothing categories
+- **Favorites filter** - Toggle to show only favorited products
+- **Price sorting** - Sort products by price (ascending/descending)
 
-## Learn More
+### ❤️ Favorites System
+- **Instant updates** - Favorites update in real-time across all components
+- **Local persistence** - Favorites are saved to localStorage
+- **Persistent across sessions** - Favorites remain after page refresh
+- **Context-based** - Shared state using React Context API
 
-To learn more about Next.js, take a look at the following resources:
+### 📱 Responsive Design
+- **Mobile-first approach** - Optimized for mobile devices
+- **Responsive grid** - Adapts from 1 to 3 columns based on screen size
+- **Touch-friendly** - Large touch targets for mobile users
+- **Adaptive layouts** - Different layouts for mobile/tablet/desktop
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🔧 Technical Implementation
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### State Management
+- **React Context** for global favorites state
+- **React hooks** for local component state
+- **localStorage** for persistent data
+- **URL parameters** for product details routing
 
-## Deploy on Vercel
+### Performance Optimizations
+- **Next.js Image Optimization** - Optimized images with proper sizing
+- **Client-side filtering** - Instant feedback without API calls
+- **Component memoization** - Prevent unnecessary re-renders
+- **Static data revalidation** - Hourly cache revalidation
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### UX Considerations
+- **Skeleton loaders** - Show during data fetching
+- **Meaningful error states** - Clear error messages
+- **Empty state handling** - Friendly messages when no results
+- **Smooth transitions** - Hover effects and animations
+- **Accessible controls** - ARIA labels and keyboard navigation
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
